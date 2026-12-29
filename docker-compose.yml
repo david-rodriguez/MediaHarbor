@@ -156,7 +156,7 @@ services:
 
   plex:
     <<: *common
-    image: lscr.io/linuxserver/plex:latest@sha256:9a1325bf0b34a50993a04be0bdcc7fab841d2a78161bd11b4db4ff8478a7ac2a
+    image: lscr.io/linuxserver/plex:latest@sha256:61b02a5581f539c418fd3aea890852ca35609ca8f47dba84283586cc168a1292
     environment:
       <<: *lsio-env
       VERSION: docker
