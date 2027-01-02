@@ -25,7 +25,7 @@ x-healthcheck: &healthcheck
 services:
   gluetun:
     <<: *common
-    image: qmcgaw/gluetun:latest@sha256:3c43ec327d7ab2b5f1dc798b92a7640de9a1e1b74a81c9a5143adb383c03d28b
+    image: qmcgaw/gluetun:latest@sha256:61aee326f840724bd208744708612155f286e568a21d662ee35188f7c9a4ecc4
     cap_add: [NET_ADMIN]
     devices: [/dev/net/tun:/dev/net/tun]
     environment:
@@ -52,7 +52,7 @@ services:
 
   qbittorrent:
     <<: *common
-    image: lscr.io/linuxserver/qbittorrent:latest@sha256:3d4c4545d51a690a0df15a2ff99038823a88a9822df8e794526447b9afbd7384
+    image: lscr.io/linuxserver/qbittorrent:latest@sha256:868760f6cfd3c2c5ecb759ddf95767f054cd2d04a4bae5bc5968274b171c6754
     network_mode: service:gluetun
     depends_on:
       gluetun:
@@ -70,7 +70,7 @@ services:
 
   port-sync:
     <<: *common
-    image: python:3.15-alpine@sha256:0f9552bb28711333da16915ec146f5e6bb44a7fdac9ced15dc17c2e0206346dd
+    image: python:3.15-alpine@sha256:13776e2caf0d34b5e76aedb7cec8682d4912b694e2cfda15ec7391124c1d211b
     network_mode: service:gluetun
     depends_on:
       gluetun:
